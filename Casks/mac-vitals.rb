@@ -12,16 +12,16 @@ cask "mac-vitals" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Mac Vitals.app"
 
   # Mac Vitals is free and not signed with a paid Apple Developer ID, so clear the
   # download quarantine; otherwise macOS asks for "Open Anyway" in Privacy & Security.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Mac Vitals.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Mac Vitals.app"],
+        writable_paths: ["{{appdir}}/Mac Vitals.app"]
   end
 
   uninstall quit: "io.github.martinmrm34.macvitals"
