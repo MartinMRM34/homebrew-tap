@@ -4,7 +4,7 @@ cask "mac-vitals" do
 
   url "https://github.com/MartinMRM34/mac-vitals/releases/download/v#{version}/MacVitals-#{version}.dmg"
   name "Mac Vitals"
-  desc "Floating CPU, memory and temperature gauge for the menu bar"
+  desc "CPU and memory gauge for the menu bar and a screen corner"
   homepage "https://github.com/MartinMRM34/mac-vitals"
 
   livecheck do
