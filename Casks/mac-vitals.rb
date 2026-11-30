@@ -29,7 +29,7 @@ cask "mac-vitals" do
   zap trash: "~/Library/Preferences/io.github.martinmrm34.macvitals.plist"
 
   caveats <<~EOS
-    For CPU and GPU temperatures in °C, also install macmon:
+    For GPU temperature and fan speeds, also install macmon:
       brew install macmon
   EOS
 end
