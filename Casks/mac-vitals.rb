@@ -1,6 +1,6 @@
 cask "mac-vitals" do
-  version "0.4.0"
-  sha256 "4c35fe0064bb7cf1d9b8a70835e5919dd301207c64e6287fdf1de337466ce185"
+  version "0.5.0"
+  sha256 "b552b3094362df1512cae2f240320fe902092b329b69f84c83c7a42285e86861"
 
   url "https://github.com/MartinMRM34/vitals/releases/download/v#{version}/MacVitals-#{version}.dmg"
   name "Mac Vitals"
