@@ -1,11 +1,11 @@
 cask "mac-vitals" do
-  version "0.3.1"
-  sha256 "1789661bea2fe054e0806119e655e9d63a93eec2cb059784806a1f4ee04aa2cb"
+  version "0.4.0"
+  sha256 "4c35fe0064bb7cf1d9b8a70835e5919dd301207c64e6287fdf1de337466ce185"
 
-  url "https://github.com/MartinMRM34/mac-vitals/releases/download/v#{version}/MacVitals-#{version}.dmg"
+  url "https://github.com/MartinMRM34/vitals/releases/download/v#{version}/MacVitals-#{version}.dmg"
   name "Mac Vitals"
   desc "CPU and memory gauge for the menu bar and a screen corner"
-  homepage "https://github.com/MartinMRM34/mac-vitals"
+  homepage "https://github.com/MartinMRM34/vitals"
 
   livecheck do
     url :url
